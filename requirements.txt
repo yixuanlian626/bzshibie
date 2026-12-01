@@ -1,9 +1,9 @@
---extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
-ultralytics-opencv-headless  # 替换原有的 opencv-python-headless
+ultralytics
+opencv-python-headless
 torch
+torchvision
 numpy
-matplotlib
-scipy
 pandas
-Pillow
+scipy
+plotly
